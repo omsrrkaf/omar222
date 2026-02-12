@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="فندق && - تجربة إقامة استثنائية في قلب المدينة">
+  <title>فندق && | حيث تبدأ قصتك</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="medium-font">
+
+<header>
+  <div class="logo">
+    <img src="fz/شعار.png" alt="فندق &&">
+  </div>
+  <nav>
+    <ul>
+      <li><a href="javascript:void(0)" data-target="home" class="nav-link active">الرئيسية</a></li>
+      <li><a href="javascript:void(0)" data-target="features" class="nav-link">الميزات الإضافية</a></li>
+      <li><a href="javascript:void(0)" data-target="packages" class="nav-link">باقات الإقامة</a></li>
+      <li><a href="javascript:void(0)" data-target="about" class="nav-link">عن الفندق</a></li>
+      <li><a href="javascript:void(0)" data-target="contact" class="nav-link">تواصل معنا</a></li>
+      <li><a href="javascript:void(0)" data-target="settings" class="nav-link">الإعدادات</a></li>
+      <li><a href="javascript:void(0)" id="cart-link" data-target="cart" class="nav-link cart-link">🛎️ حجوزاتي <span id="cart-count" class="cart-count">0</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  
+  <!-- الصفحة الرئيسية -->
+  <section id="home" class="page active">
+    <div class="hero-section">
+<h1 class="hero-title" data-i18n="home.title">مرحباً بك في فندق && 🏨</h1>
+      <p class="hero-subtitle">حيث كل لحظة هي قصة... استمتع بإقامة لا تُنسى ✨</p>
+      <button class="cta-button" data-target="packages">استكشف باقاتنا</button>
+    </div>
+
+    <div class="features-section">
+      <div class="feature-card">
+        <span class="feature-icon">🌟</span>
+        <h3>ضيافة من القلب</h3>
+        <p>فريق محترف يعمل بشغف لراحتك</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🏊‍♂️</span>
+        <h3>مرافق عالمية</h3>
+        <p>كل ما تحتاجه في مكان واحد</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">📍</span>
+        <h3>موقع استراتيجي</h3>
+        <p>في قلب المدينة النابض</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- صفحة الميزات الإضافية -->
+  <section id="features" class="page">
+    <header class="page-header">
+      <h2 class="section-title">✨ ميزات إضافية لتجربة أفضل</h2>
+      <p class="section-subtitle">اختر ما يناسبك من خدماتنا المميزة</p>
+    </header>
+
+    <div class="product-grid">
+      <!-- ميزة 1 -->
+      <article class="product" data-id="101">
+        <div class="product-badge">الأكثر طلباً</div>
+        <div class="product-image">
+          <img src="fz/افطار.jpg" alt="إفطار عالمي فاخر" loading="lazy">
+        </div>
+        <div class="product-content">
+          <h3 class="product-title">🍳 بوفيه الإفطار العالمي</h3>
+          <p class="product-description">أكثر من 50 صنف من المأكولات العالمية الطازجة يومياً</p>
+          <div class="product-footer">
+            <span class="product-price" data-price="120">120 ريال / يومياً</span>
+            <button class="add-product btn-primary" data-name="بوفيه الإفطار العالمي" data-price="120">أضف للحجز</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ميزة 2 -->
+      <article class="product" data-id="102">
+        <div class="product-badge special">مميز</div>
+        <div class="product-image">
+          <img src="fz/جلسات مساج.webp" alt="سبا وعلاجات" loading="lazy">
+        </div>
+        <div class="product-content">
+          <h3 class="product-title">💆‍♀️ رحلة السبا الملكية</h3>
+          <p class="product-description">3 ساعات من الاسترخاء التام: مساج + سونا + جاكوزي</p>
+          <div class="product-footer">
+            <span class="product-price" data-price="450">450 ريال / الجلسة</span>
+            <button class="add-product btn-primary" data-name="رحلة السبا الملكية" data-price="450">أضف للحجز</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ميزة 3 -->
+      <article class="product" data-id="103">
+        <div class="product-image">
+          <img src="fz/مساعد شخصي.jpg" alt="خدمة الكونسيرج الشخصي" loading="lazy">
+        </div>
+        <div class="product-content">
+          <h3 class="product-title">👔 كونسيرج شخصي 24/7</h3>
+          <p class="product-description">مساعد شخصي لتنظيم كل احتياجاتك وحجوزاتك</p>
+          <div class="product-footer">
+            <span class="product-price" data-price="200">200 ريال / يومياً</span>
+            <button class="add-product btn-primary" data-name="كونسيرج شخصي 24/7" data-price="200">أضف للحجز</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ميزة 4 -->
+      <article class="product" data-id="104">
+        <div class="product-badge">جديد</div>
+        <div class="product-image">
+          <img src="fz/وجبات مخصصة.jpg" alt="تجربة العشاء الفاخر" loading="lazy">
+        </div>
+        <div class="product-content">
+          <h3 class="product-title">🍽️ عشاء الشيف الخاص</h3>
+          <p class="product-description">وجبة مكونة من 7 أطباق يعدها الشيف خصيصاً لك</p>
+          <div class="product-footer">
+            <span class="product-price" data-price="600">600 ريال / للشخصين</span>
+            <button class="add-product btn-primary" data-name="عشاء الشيف الخاص" data-price="600">أضف للحجز</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ميزة 5 -->
+      <article class="product" data-id="105">
+        <div class="product-badge special">VIP</div>
+        <div class="product-image">
+          <img src="fz/سياره مخصوص.jpg" alt="ليموزين فاخرة" loading="lazy">
+        </div>
+        <div class="product-content">
+          <h3 class="product-title">🚗 خدمة الليموزين الفاخرة</h3>
+          <p class="product-description">سيارة مرسيدس S-Class مع سائق خاص لمدة 4 ساعات</p>
+          <div class="product-footer">
+            <span class="product-price" data-price="800">800 ريال / يومياً</span>
+            <button class="add-product btn-primary" data-name="خدمة الليموزين الفاخرة" data-price="800">أضف للحجز</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ميزة 6 -->
+      <article class="product" data-id="106">
+        <div class="product-image">
+          <img src="fz/يوغا.jpg" alt="جلسة يوغا خاصة" loading="lazy">
+        </div>
+        <div class="product-content">
+          <h3 class="product-title">🧘‍♀️ يوغا الشروق الخاصة</h3>
+          <p class="product-description">جلسة يوغا على السطح مع إطلالة المدينة عند الشروق</p>
+          <div class="product-footer">
+            <span class="product-price" data-price="180">180 ريال / الجلسة</span>
+            <button class="add-product btn-primary" data-name="يوغا الشروق الخاصة" data-price="180">أضف للحجز</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ميزة 7 -->
+      <article class="product" data-id="107">
+        <div class="product-badge">رومانسي</div>
+        <div class="product-image">
+          <img src="fz/غرفة مزينه.jpg" alt="باقة المفاجأة الرومانسية" loading="lazy">
+        </div>
+        <div class="product-content">
+          <h3 class="product-title">💐 مفاجأة رومانسية</h3>
+          <p class="product-description">تزيين الغرفة بالورود والشموع + شوكولاتة فاخرة</p>
+          <div class="product-footer">
+            <span class="product-price" data-price="350">350 ريال / مرة واحدة</span>
+            <button class="add-product btn-primary" data-name="مفاجأة رومانسية" data-price="350">أضف للحجز</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- ميزة 8 -->
+      <article class="product" data-id="108">
+        <div class="product-image">
+          <img src="fz/نادي المغامرين الصغار.jpg" alt="نادي الأطفال المميز" loading="lazy">
+        </div>
+        <div class="product-content">
+          <h3 class="product-title">🎨 نادي المغامرين الصغار</h3>
+          <p class="product-description">أنشطة وألعاب تعليمية مع مشرفين متخصصين</p>
+          <div class="product-footer">
+            <span class="product-price" data-price="150">150 ريال / يومياً</span>
+            <button class="add-product btn-primary" data-name="نادي المغامرين الصغار" data-price="150">أضف للحجز</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- صفحة باقات الإقامة -->
+  <section id="packages" class="page">
+    <header class="page-header">
+      <h2 class="section-title">🏨 باقات الإقامة المميزة</h2>
+      <p class="section-subtitle">كل باقة مصممة خصيصاً لتناسب احتياجاتك</p>
+    </header>
+
+    <div class="packages-grid">
+      <!-- باقة سولو -->
+      <article class="package" data-package-id="p1" data-package-name="باقة سولو - المسافر المنفرد" data-package-price="650">
+        <div class="package-header">
+          <span class="package-icon">🎒</span>
+          <h3>سولو - Solo</h3>
+          <span class="package-tag">للمسافر المنفرد</span>
+        </div>
+        <p class="package-description">مثالية للباحثين عن الخصوصية والهدوء، غرفة مريحة مع كل ما تحتاجه</p>
+        <p class="price" data-original-price="650">
+          <span class="price-label">السعر:</span>
+          <span class="price-amount">650</span>
+          <span class="price-currency">ريال / ليلة</span>
+        </p>
+        <button class="package-details-btn" data-target="package1-details">استكشف التفاصيل</button>
+      </article>
+
+      <!-- باقة ديو -->
+      <article class="package featured" data-package-id="p2" data-package-name="باقة ديو - للأزواج" data-package-price="1100">
+        <div class="package-ribbon">الأكثر رومانسية</div>
+        <div class="package-header">
+          <span class="package-icon">💑</span>
+          <h3>ديو - Duo</h3>
+          <span class="package-tag">للأزواج والعشاق</span>
+        </div>
+        <p class="package-description">تجربة رومانسية لا تُنسى مع إطلالة ساحرة وخدمات VIP</p>
+        <p class="price" data-original-price="1100">
+          <span class="price-label">السعر:</span>
+          <span class="price-amount">1100</span>
+          <span class="price-currency">ريال / ليلة</span>
+        </p>
+        <button class="package-details-btn" data-target="package2-details">استكشف التفاصيل</button>
+      </article>
+
+      <!-- باقة فاميليا -->
+      <article class="package premium" data-package-id="p3" data-package-name="باقة فاميليا - العائلية" data-package-price="1600">
+        <div class="package-header">
+          <span class="package-icon">👨‍👩‍👧‍👦</span>
+          <h3>فاميليا - Familia</h3>
+          <span class="package-tag">العائلة السعيدة</span>
+        </div>
+        <p class="package-description">جناح عائلي واسع مع أنشطة ترفيهية لجميع الأعمار</p>
+        <p class="price" data-original-price="1600">
+          <span class="price-label">السعر:</span>
+          <span class="price-amount">1600</span>
+          <span class="price-currency">ريال / ليلة</span>
+        </p>
+        <button class="package-details-btn" data-target="package3-details">استكشف التفاصيل</button>
+      </article>
+
+      <!-- باقة مخصصة -->
+      <article class="package custom" id="custom-package">
+        <div class="package-header">
+          <span class="package-icon">⚙️</span>
+          <h3>باقتك المخصصة</h3>
+          <span class="package-tag">صممها بنفسك</span>
+        </div>
+        <p class="package-description">اختر ما يناسبك من ميزاتنا واصنع باقتك الخاصة</p>
+        <button class="package-details-btn" id="create-custom-package" data-target="custom-package-details">ابدأ التصميم</button>
+      </article>
+    </div>
+
+    <!-- تفاصيل باقة سولو -->
+    <article id="package1-details" class="package-content page">
+      <button class="back-btn">← رجوع</button>
+      <div class="package-details-header">
+        <span class="package-icon-large">🎒</span>
+        <h3>باقة سولو - Solo</h3>
+      </div>
+      <ul class="package-features">
+        <li><span class="check-icon">✓</span> غرفة ديلوكس مفردة مع إطلالة على المدينة</li>
+        <li><span class="check-icon">✓</span> واي فاي فائق السرعة مجاناً</li>
+        <li><span class="check-icon">✓</span> إفطار كونتيننتال في الغرفة أو المطعم</li>
+        <li><span class="check-icon">✓</span> صحيفة يومية مجانية</li>
+        <li><span class="check-icon">✓</span> استخدام مجاني لصالة الجيم والمسبح</li>
+        <li><span class="check-icon">✓</span> خصم 15% على خدمات السبا</li>
+      </ul>
+      <p class="price featured-price" data-original-price="650">
+        <span class="price-label">السعر:</span> 
+        <span class="price-amount">650</span>
+        <span class="price-currency">ريال / ليلة</span>
+      </p>
+      <button class="add-package-to-cart btn-primary" data-package-name="باقة سولو - المسافر المنفرد" data-package-price="650">احجز الآن</button>
+    </article>
+
+    <!-- تفاصيل باقة ديو -->
+    <article id="package2-details" class="package-content page">
+      <button class="back-btn">← رجوع</button>
+      <div class="package-details-header">
+        <span class="package-icon-large">💑</span>
+        <h3>باقة ديو - Duo</h3>
+      </div>
+      <ul class="package-features">
+        <li><span class="check-icon">✓</span> جناح رومانسي مع شرفة وإطلالة بانورامية</li>
+        <li><span class="check-icon">✓</span> زجاجة شمبانيا فاخرة عند الوصول</li>
+        <li><span class="check-icon">✓</span> إفطار في الغرفة مع تزيين رومانسي</li>
+        <li><span class="check-icon">✓</span> عشاء رومانسي لشخصين في مطعم السطح</li>
+        <li><span class="check-icon">✓</span> جلسة مساج مزدوجة للأزواج (ساعة واحدة)</li>
+        <li><span class="check-icon">✓</span> تنسيق زهور طازجة يومياً في الغرفة</li>
+        <li><span class="check-icon">✓</span> Late check-out حتى الساعة 4 مساءً</li>
+      </ul>
+      <p class="price featured-price" data-original-price="1100">
+        <span class="price-label">السعر:</span> 
+        <span class="price-amount">1100</span>
+        <span class="price-currency">ريال / ليلة</span>
+      </p>
+      <button class="add-package-to-cart btn-primary" data-package-name="باقة ديو - للأزواج" data-package-price="1100">احجز الآن</button>
+    </article>
+
+    <!-- تفاصيل باقة فاميليا -->
+    <article id="package3-details" class="package-content page">
+      <button class="back-btn">← رجوع</button>
+      <div class="package-details-header">
+        <span class="package-icon-large">👨‍👩‍👧‍👦</span>
+        <h3>باقة فاميليا - Familia</h3>
+      </div>
+      <ul class="package-features">
+        <li><span class="check-icon">✓</span> جناح عائلي فاخر بـ 2 غرفة نوم + صالة</li>
+        <li><span class="check-icon">✓</span> إفطار بوفيه مفتوح لـ 4 أشخاص</li>
+        <li><span class="check-icon">✓</span> دخول مجاني لنادي الأطفال طوال اليوم</li>
+        <li><span class="check-icon">✓</span> غرفة ألعاب إلكترونية للأطفال</li>
+        <li><span class="check-icon">✓</span> وجبة أطفال مجانية في المطعم</li>
+        <li><span class="check-icon">✓</span> استخدام المسبح العائلي والألعاب المائية</li>
+        <li><span class="check-icon">✓</span> سرير أطفال ومقعد طعام مجاناً</li>
+        <li><span class="check-icon">✓</span> خدمة مربية أطفال (ساعتين مجاناً يومياً)</li>
+      </ul>
+      <p class="price featured-price" data-original-price="1600">
+        <span class="price-label">السعر:</span> 
+        <span class="price-amount">1600</span>
+        <span class="price-currency">ريال / ليلة</span>
+      </p>
+      <button class="add-package-to-cart btn-primary" data-package-name="باقة فاميليا - العائلية" data-package-price="1600">احجز الآن</button>
+    </article>
+
+    <!-- الباقة المخصصة -->
+    <article id="custom-package-details" class="package-content page" style="display:none;">
+      <button class="back-btn">← رجوع</button>
+      <div class="package-details-header">
+        <span class="package-icon-large">🎨</span>
+        <h3>صمم باقتك المثالية</h3>
+      </div>
+      <div id="all-products" class="custom-products-grid"></div>
+      <div id="custom-package-summary" class="summary-box">
+        <h4>✨ ملخص باقتك المخصصة</h4>
+        <ul id="selected-products" class="selected-list"></ul>
+        <p id="total-price" class="total-price">
+          <span class="total-label">المجموع:</span> 
+          <span class="total-amount">0</span> 
+          <span class="total-currency">ريال</span>
+        </p>
+        <button id="finalize-package" class="finalize-btn btn-primary">أضف للحجوزات 🎉</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- صفحة عن الفندق -->
+  <section id="about" class="page">
+    <header class="page-header">
+      <h2 class="section-title">🏛️ قصة فندق &&</h2>
+      <p class="section-subtitle">رحلتنا في صناعة الذكريات</p>
+    </header>
+
+    <div class="sustainability-grid">
+      <article class="sustainability-card">
+        <div class="sustainability-icon">✨</div>
+        <h3>رحلتنا</h3>
+        <p>بدأنا من حلم بسيط: أن نخلق مكاناً تُصنع فيه الذكريات الجميلة</p>
+      </article>
+
+      <article class="sustainability-card">
+        <div class="sustainability-icon">🎯</div>
+        <h3>رؤيتنا</h3>
+        <p>أن نكون البيت الثاني لكل مسافر، حيث يشعر بالانتماء والراحة</p>
+      </article>
+
+      <article class="sustainability-card">
+        <div class="sustainability-icon">❤️</div>
+        <h3>قيمنا</h3>
+        <p>الضيافة من القلب، الاهتمام بالتفاصيل، والشغف بإسعاد ضيوفنا</p>
+      </article>
+
+      <article class="sustainability-card">
+        <div class="sustainability-icon">🌍</div>
+        <h3>التزامنا البيئي</h3>
+        <p>نؤمن بمسؤوليتنا تجاه الكوكب، لذا نتبع أفضل الممارسات الخضراء</p>
+      </article>
+
+      <article class="sustainability-card">
+        <div class="sustainability-icon">👨‍🍳</div>
+        <h3>فريقنا</h3>
+        <p>محترفون شغوفون، كل واحد منهم خبير في مجاله ويعمل بحب</p>
+      </article>
+
+      <article class="sustainability-card">
+        <div class="sustainability-icon">🏆</div>
+        <h3>إنجازاتنا</h3>
+        <p>فخورون بثقة ضيوفنا وبالجوائز التي حصدناها على مر السنين</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- صفحة التواصل -->
+  <section id="contact" class="page">
+    <header class="page-header">
+      <h2 class="section-title">📞 لنبدأ محادثة</h2>
+      <p class="section-subtitle">نحن دائماً هنا للاستماع إليك</p>
+    </header>
+
+    <div class="contact-container">
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="name">الاسم الكامل <span class="required">*</span></label>
+          <input type="text" id="name" placeholder="كيف نناديك؟" required>
+        </div>
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني <span class="required">*</span></label>
+          <input type="email" id="email" placeholder="للتواصل معك" required>
+        </div>
+        <div class="form-group">
+          <label for="message">رسالتك <span class="required">*</span></label>
+          <textarea id="message" rows="5" placeholder="ما الذي يمكننا مساعدتك فيه؟" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn btn-primary">أرسل رسالتك 📨</button>
+      </form>
+
+      <aside class="contact-info">
+        <h3>معلومات التواصل</h3>
+        <div class="info-item">
+          <span class="info-icon">📍</span>
+          <span>شارع الملك عبدالله الثاني، عمّان</span>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">📞</span>
+          <span dir="ltr">+962 6 XXX XXXX</span>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">✉️</span>
+          <span>hello@hotel-and.com</span>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">⏰</span>
+          <span>نحن معك 24/7، دائماً</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+   <!-- صفحة الإعدادات -->
+  <section id="settings" class="page">
+    <header class="page-header">
+      <h2 class="section-title">⚙️ إعداداتك الشخصية</h2>
+      <p class="section-subtitle">خصص تجربتك كما تحب</p>
+    </header>
+
+    <div class="settings-grid">
+      <div class="settings-card">
+        <div class="settings-icon">🌐</div>
+        <label for="language-select">اللغة</label>
+        <select id="language-select" class="settings-select">
+          <option value="ar" selected>العربية 🇸🇦</option>
+          <option value="en">English 🇬🇧</option>
+        </select>
+      </div>
+
+      <div class="settings-card">
+        <div class="settings-icon">🔤</div>
+        <label for="font-size-select">حجم الخط</label>
+        <select id="font-size-select" class="settings-select">
+          <option value="small">صغير</option>
+          <option value="medium" selected>متوسط</option>
+          <option value="large">كبير</option>
+        </select>
+      </div>
+
+      <div class="settings-card">
+        <div class="settings-icon">🌙</div>
+        <label for="dark-mode-label">الوضع الداكن</label>
+        <label class="toggle-switch" for="dark-mode-toggle">
+          <input type="checkbox" id="dark-mode-toggle" class="toggle-input">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <div class="settings-card">
+        <div class="settings-icon">💰</div>
+        <label for="currency-select">العملة</label>
+        <select id="currency-select" class="settings-select">
+          <option value="SAR">ريال سعودي</option>
+          <option value="USD">دولار أمريكي</option>
+          <option value="EUR">يورو</option>
+          <option value="JOD" selected>دينار أردني</option>
+          <option value="AED">درهم إماراتي</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <section class="payment-methods">
+      <h3>نقبل جميع طرق الدفع</h3>
+      <div class="payment-options">
+        <button class="payment-btn" data-method="visa">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" loading="lazy">
+        </button>
+        <button class="payment-btn" data-method="mastercard">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard" loading="lazy">
+        </button>
+        <button class="payment-btn" data-method="cash">
+          <span>💵 نقداً عند الوصول</span>
+        </button>
+      </div>
+    </section>
+    <div class="footer-bottom">
+      <p>&copy; 2025 فندق &&. كل الحقوق محفوظة.</p>
+      <p>صُنع بكل ❤️ لضيوفنا الأعزاء</p>
+    </div>
+  </div>
+</footer>
+
+<div id="payment-modal" class="modal">
+  <div class="modal-overlay"></div>
+  <div class="modal-content">
+    <button class="close-modal">&times;</button>
+    <h3 id="payment-modal-title" class="modal-title">أكمل حجزك 🎉</h3>
+    <form id="payment-form" class="payment-form">
+      <div id="visa-fields" class="payment-fields">
+        <div class="form-group">
+          <label for="card-number">رقم البطاقة</label>
+          <input type="text" id="card-number" placeholder="XXXX XXXX XXXX XXXX" maxlength="16" required>
+        </div>
+        <div class="form-group">
+          <label for="card-holder">اسم حامل البطاقة</label>
+          <input type="text" id="card-holder" placeholder="كما هو مكتوب على البطاقة" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="card-expiry">تاريخ الانتهاء</label>
+            <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" required>
+          </div>
+          <div class="form-group">
+            <label for="card-cvv">CVV</label>
+            <input type="text" id="card-cvv" placeholder="XXX" maxlength="3" required>
+          </div>
+        </div>
+      </div>
+      <div id="mastercard-fields" class="payment-fields" style="display:none;">
+        <div class="form-group">
+          <label for="card-number-mc">رقم البطاقة</label>
+          <input type="text" id="card-number-mc" placeholder="XXXX XXXX XXXX XXXX" maxlength="16" required>
+        </div>
+        <div class="form-group">
+          <label for="card-holder-mc">اسم حامل البطاقة</label>
+          <input type="text" id="card-holder-mc" placeholder="كما هو مكتوب على البطاقة" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="card-expiry-mc">تاريخ الانتهاء</label>
+            <input type="text" id="card-expiry-mc" placeholder="MM/YY" maxlength="5" required>
+          </div>
+          <div class="form-group">
+            <label for="card-cvv-mc">CVV</label>
+            <input type="text" id="card-cvv-mc" placeholder="XXX" maxlength="3" required>
+          </div>
+        </div>
+      </div>
+      <div id="cash-fields" class="payment-fields" style="display:none;">
+        <p class="info-message">✅ رائع! سندفع عند الوصول للفندق</p>
+        <div class="form-group">
+          <label for="phone-number">رقم هاتفك</label>
+          <input type="tel" id="phone-number" placeholder="للتأكيد والتواصل" required>
+        </div>
+      </div>
+      <button type="submit" class="submit-payment-btn btn-primary">أكّد حجزي الآن 🚀</button>
+    </form>
+  </div>
+</div>
+
+<section id="cart" class="page cart-page">
+  <div class="cart-container">
+    <button class="back-btn" id="cart-back">← رجوع</button>
+    <h2 class="cart-title">🎯 حجوزاتي</h2>
+    <div id="cart-items" class="cart-items-container">
+      <p id="empty-cart-message" class="empty-cart">لا توجد حجوزات بعد... ابدأ الآن! 🏨</p>
+    </div>
+    <aside id="cart-summary" class="cart-summary">
+      <h3>📊 ملخص الحجز</h3>
+      <div class="summary-details">
+        <div class="summary-row">
+          <span>المجموع:</span>
+          <span id="cart-total" class="summary-value">0 ريال</span>
+        </div>
+        <div class="summary-row">
+          <span>الضريبة (15%):</span>
+          <span class="summary-value free-shipping">مشمولة</span>
+        </div>
+        <div class="summary-total">
+          <span>الإجمالي النهائي:</span>
+          <span id="final-total" class="total-value">0 ريال</span>
+        </div>
+      </div>
+      <button id="checkout-btn" class="checkout-btn btn-primary">إتمام الحجز الآن 🎉</button>
+    </aside>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
